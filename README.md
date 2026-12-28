@@ -64,6 +64,3 @@
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=zhfju&bg_color=0D1117&color=CE7FA8&title_color=FA9992&line=F48C93&point=FA9992&area_color=9B5184&area=true&hide_border=true" width="98%" alt="Activity Graph" />
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:271949,50:9B5184,100:FA9992&height=110&section=footer" alt="Footer" width="100%" />
-</p>
